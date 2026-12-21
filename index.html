@@ -1,1 +1,182 @@
-Hello Wolrd
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slavik · Software developer & travel addict</title>
+  <meta name="description" content="Slavik is a software developer and a travel addict. Projects in Kotlin, Go, TypeScript and JavaScript, plus a map of the places he has been." />
+  <meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1420" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Slavik · Software developer & travel addict" />
+  <meta property="og:description" content="Code, side projects and a map of the places I've been." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://slavikmanukyan.github.io/" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script>
+    // Apply the saved theme before paint, so there is no flash.
+    document.documentElement.classList.remove("no-js");
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__mark" aria-hidden="true">S</span>
+        <span class="brand__name" data-bind="name">Slavik</span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#code">Code</a>
+        <a href="#travel">Travel</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch light or dark theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────────── HERO ───────────── -->
+    <section class="hero wrap">
+      <div class="hero__text reveal">
+        <p class="prompt"><span class="prompt__user">~/slavik</span> <span class="prompt__sign">$</span> whoami<span class="caret" aria-hidden="true"></span></p>
+        <h1 class="hero__title">
+          <span data-bind="role">Software developer</span><br />
+          <em class="scribble" data-bind="tagline">&amp; travel addict.</em>
+        </h1>
+        <p class="hero__intro" data-bind="intro">I build things for the web, for Android and for the command line. Then I close the laptop, pack a bag and go somewhere I haven't been yet.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#code">See my work</a>
+          <a class="btn btn--ghost" href="#travel">Where I've been</a>
+        </div>
+      </div>
+
+      <div class="pass reveal" aria-hidden="true">
+        <div class="pass__main">
+          <div class="pass__head">
+            <span>BOARDING PASS</span>
+            <span class="pass__airline">SM AIR</span>
+          </div>
+          <div class="pass__route">
+            <div>
+              <small>FROM</small>
+              <strong>LOC</strong>
+              <span>localhost</span>
+            </div>
+            <svg class="pass__flight" viewBox="0 0 160 60">
+              <path id="arc" d="M8 50 Q80 -12 152 50" />
+              <g class="plane">
+                <path d="M0 0 L-9 -4 L-7 0 L-9 4 Z M-4 0 L-7 -7 L-5 -7 L1 0 L-5 7 L-7 7 Z" />
+              </g>
+            </svg>
+            <div class="ta-r">
+              <small>TO</small>
+              <strong>ANY</strong>
+              <span>anywhere</span>
+            </div>
+          </div>
+          <div class="pass__grid">
+            <div><small>PASSENGER</small><span data-bind="name">Slavik</span></div>
+            <div><small>FLIGHT</small><span>SM 0x2A</span></div>
+            <div><small>GATE</small><span>main</span></div>
+            <div><small>SEAT</small><span>1A</span></div>
+          </div>
+        </div>
+        <div class="pass__stub">
+          <small>STATUS</small>
+          <span class="pass__status">ON TIME</span>
+          <div class="barcode"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── STATS ───────────── -->
+    <section class="stats wrap reveal" aria-label="At a glance">
+      <div class="stat"><strong id="stat-repos">30+</strong><span>public repos</span></div>
+      <div class="stat"><strong id="stat-langs">5</strong><span>languages in rotation</span></div>
+      <div class="stat"><strong>2016</strong><span>shipping code since</span></div>
+      <div class="stat"><strong id="stat-countries">0</strong><span>countries visited</span></div>
+    </section>
+
+    <!-- ───────────── CODE ───────────── -->
+    <section class="section wrap" id="code">
+      <header class="section__head reveal">
+        <p class="eyebrow"><span>01</span> Code</p>
+        <h2>Things I've built</h2>
+        <p class="lede">From cryptography exercises in Go to a peer-to-peer clipboard for Android and macOS.</p>
+      </header>
+
+      <div class="cards" id="projects">
+        <div class="lab reveal" id="lab-card">
+          <p class="lang" style="--lang:#00ADD8">Go · experiments</p>
+          <h3>The lab</h3>
+          <p>Small tools from my coding-theory and cryptography days: error-correcting codes, checksums and ciphers.</p>
+          <div class="chips" id="lab"></div>
+        </div>
+      </div>
+
+      <p class="more reveal">
+        <a class="btn btn--ghost" id="gh-all" href="https://github.com/slavikmanukyan?tab=repositories">All repositories on GitHub →</a>
+      </p>
+    </section>
+
+    <!-- ───────────── TRAVEL ───────────── -->
+    <section class="section section--travel" id="travel">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span>02</span> Travel</p>
+          <h2>Every trip gets a pin</h2>
+          <p class="lede">Travelling is the other half of me. Here's the map so far.</p>
+        </header>
+
+        <div class="travel-stats reveal" id="travel-stats"></div>
+
+        <figure class="map reveal" id="map">
+          <div class="map__tip" id="map-tip" role="status" aria-live="polite"></div>
+        </figure>
+
+        <div class="stamps" id="stamps"></div>
+
+        <div class="postcards" id="postcards" hidden>
+          <h3 class="reveal">Postcards</h3>
+          <div class="postcards__grid" id="postcards-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── CONTACT ───────────── -->
+    <section class="section wrap contact" id="contact">
+      <div class="contact__card reveal">
+        <p class="eyebrow"><span>03</span> Contact</p>
+        <h2>Got a project, or a place I should see?</h2>
+        <p class="lede">Either way, I'd like to hear about it.</p>
+        <div class="contact__links" id="links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>© <span id="year"></span> <span data-bind="name">Slavik</span>. Hand-built with HTML, CSS and a little JavaScript, hosted on GitHub Pages.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Your content lives in these three files -->
+  <script src="data/site.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="data/travel.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
